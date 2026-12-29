@@ -1,0 +1,6 @@
+{
+  "name": "Dadu 3D",
+  "description": "Simulator dadu 3 dimensi realistis dengan fisika lemparan, berbagai jenis dadu polihedral, pilihan material, dan sintesis suara benturan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
